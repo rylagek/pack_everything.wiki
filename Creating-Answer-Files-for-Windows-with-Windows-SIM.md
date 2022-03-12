@@ -374,9 +374,9 @@ You can also use a generic product key to create an answer file:
 Windows 10 Pro: VK7JG-NPHTM-C97JM-9MPGT-3V66T.
 Windows 10 Home: YTMG3-N6DKC-DKB77-7M9GH-8HVX7.
 Windows 10 Enterprise: NPPR9-FWDCX-D2C8J-H872K-2YT43.
-Server 2019 Standard: **here**
+Windows Server 2019 Standard: N69G4-B89J2-4G8F4-WWYCC-J464C
 ```
-You can always check this Microsoft support website to find the appropriate generic key for your installation.
+You can always check this [website](https://docs.microsoft.com/en-us/windows-server/get-started/kms-client-activation-keys#windows-server-ltsc-versions) to find the appropriate generic key for your installation.
 
 # Pass 4 specialize
 If you want to configure additional settings, such as model, manufacturer, computer name, ownership name, timezone, and more during the installation, while in the Windows System Image Manager, use these steps:
