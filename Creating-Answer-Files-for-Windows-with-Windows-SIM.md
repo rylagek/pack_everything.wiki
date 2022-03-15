@@ -519,3 +519,17 @@ You can check out this Microsoft support website to learn more about each settin
 While creating a bootable media with the instructions to install Windows 10 automatically has a lot of steps, the automation process will save you a significant amount of time and hassle, especially when you're in a network environment where you need to setup Windows 10 on multiple machines.
 
 We're focusing on the minimum steps to perform an unattended clean installation of Windows 10 to help get started with the process. It's up to you to dig through and configure the components you need to comply with your situation. Furthermore, depending on your installation requirements, you may need to create multiple answer files.
+
+# Specifically helpful features to note
+- turn off first boot
+- enable administrator on windows 10
+- add user accounts
+- configure domain
+- configure dns
+- turn off updates
+- run initial commands
+  - synchronous and asynchronous
+- set gpo's
+- install vmware-tools
+- install drivers
+- enable winrm
