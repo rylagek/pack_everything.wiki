@@ -1,0 +1,34 @@
+Checklist of supported OS and build notes:
+- [x] Ubuntu 20.04 Server
+- [ ] Ubuntu 20.04 Desktop
+- [ ] Ubuntu 16.04 Server
+- [ ] Ubuntu 16.04 Desktop
+- [x] Rocky Linux
+- [ ] Kali Linux
+- [ ] Project 9
+- [ ] TrueNAS
+- [ ] REMNUX
+- [ ] Security Onion
+- [ ] Qubes OS
+- [ ] SIFT
+- [ ] OpenBSD
+- [ ] pfSense Router
+- [ ] Parrot
+- [ ] Arch
+- [ ] PureOS
+- [ ] FreeBSD
+- [ ] Gentoo
+- [ ] busybox
+- [ ] Pentoo
+- [ ] TAILS
+- [ ] Oracle Solaris
+- [ ] Debian 11
+- [ ] Raspberry Pi OS	
+- [ ] Slackware
+- [x] Windows 10	
+- [x] Windows Server 2k19	
+- [ ] Windows Server 2k16
+- [ ] Windows Server 2k12
+- [ ] Windows XP
+- [ ] Windows 7
+- [ ] Windows Vista
